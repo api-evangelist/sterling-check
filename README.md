@@ -1,4 +1,4 @@
-# Sterling
+# Sterling Check
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@ Sterling (Sterling Check Corp) is a global background and identity screening pro
 
 **Areas:** Background Screening · Identity Verification · Background Checks · Human Resources · Compliance · Gated API
 
-## Sterling on APIs.io
+## Sterling Check on APIs.io
 
-Everything profiled for Sterling is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sterling-check/](https://apis.io/providers/sterling-check/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Sterling Check is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sterling-check/](https://apis.io/providers/sterling-check/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (7)
 
@@ -92,6 +92,26 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Sterling Check Agentic Access](https://apis.io/agentic-access/sterling-check/sterling-check-agentic-access/)
 
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [Candidate](https://apis.io/schemas/sterling-check/sterling-check-candidate/)
+- [CandidateCreate](https://apis.io/schemas/sterling-check/sterling-check-candidate-create/)
+- [Invite](https://apis.io/schemas/sterling-check/sterling-check-invite/)
+- [Package](https://apis.io/schemas/sterling-check/sterling-check-package/)
+- [Report](https://apis.io/schemas/sterling-check/sterling-check-report/)
+- [Screening](https://apis.io/schemas/sterling-check/sterling-check-screening/)
+- [ScreeningCreate](https://apis.io/schemas/sterling-check/sterling-check-screening-create/)
+- [WebhookSubscription](https://apis.io/schemas/sterling-check/sterling-check-webhook-subscription/)
+- [WebhookSubscriptionCreate](https://apis.io/schemas/sterling-check/sterling-check-webhook-subscription-create/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sterling Check Context](https://apis.io/jsonld/sterling-check/sterling-check-context/)
+
 #### Collections (8)
 
 Postman and Open Collection request collections.
@@ -104,6 +124,12 @@ Postman and Open Collection request collections.
 - [Sterling Authentication Reports API](https://apis.io/collections/sterling-check/open-sterling-check-reports-api/)
 - [Sterling Authentication Screenings API](https://apis.io/collections/sterling-check/open-sterling-check-screenings-api/)
 - [Sterling Authentication Webhooks API](https://apis.io/collections/sterling-check/open-sterling-check-webhooks-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Sterling Check API Rules](https://apis.io/rules/sterling-check/sterling-check-rules/)
 
 #### Security (2)
 
@@ -143,21 +169,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.sterlingcheck.com)
 - [Documentation](https://apidocs.sterlingcheck.app/)
 - [Blog](https://fadv.com/resources/news/)
+- [Privacy policy](https://privacy.sterlingcheck.com/)
 
 ## API Evangelist rating
 
-**Kin Score 27.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 48.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 52.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 25.0** — agent-aware
+**Agent readiness 30.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -167,7 +194,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -180,8 +207,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Employment & Payroll
+**Regulatory alignment 15.7** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sterling-check/](https://apis.io/providers/sterling-check/).
 
@@ -189,7 +223,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sterling: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sterling Check: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
